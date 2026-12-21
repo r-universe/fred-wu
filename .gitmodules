@@ -2,6 +2,9 @@
 	path = .registry
 	url = https://github.com/fred-wu/fred-wu.r-universe.dev
 	branch = HEAD
+[submodule "accelerate"]
+	path = accelerate
+	url = https://github.com/Fred-Wu/accelerate
 [submodule "anotherSAS7bdat"]
 	path = anotherSAS7bdat
 	url = https://github.com/Fred-Wu/anotherSAS7bdat
